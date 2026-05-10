@@ -1,0 +1,188 @@
+{
+  "extension_name": {
+    "message": "PixelPerfect"
+  },
+  "extension_description": {
+    "message": "Overlay design mockups on web pages to check pixel-perfect alignment."
+  },
+  "action_title": {
+    "message": "PixelPerfect"
+  },
+  "options_page_title": {
+    "message": "PixelPerfect Settings"
+  },
+  "options_heading": {
+    "message": "Settings"
+  },
+  "options_description": {
+    "message": "These MV3 settings follow the same layout as the classic PerfectPixel options."
+  },
+  "options_language_label": {
+    "message": "Language"
+  },
+  "options_language_en": {
+    "message": "EN"
+  },
+  "options_language_ru": {
+    "message": "RU"
+  },
+  "options_reset_to_defaults": {
+    "message": "Reset to defaults"
+  },
+  "options_saved_automatically": {
+    "message": "Settings are saved automatically."
+  },
+  "options_saved": {
+    "message": "Saved."
+  },
+  "options_save_error": {
+    "message": "Could not save this setting."
+  },
+  "options_reset": {
+    "message": "Settings were reset."
+  },
+  "setting_group_mouse_keyboard": {
+    "message": "Mouse and keyboard"
+  },
+  "setting_group_behavior": {
+    "message": "Behavior"
+  },
+  "setting_group_new_layer_behavior": {
+    "message": "New layer behavior"
+  },
+  "setting_group_design": {
+    "message": "Design"
+  },
+  "setting_enable_hotkeys_label": {
+    "message": "Enable hotkeys"
+  },
+  "setting_enable_mousewheel_opacity_label": {
+    "message": "Enable mousewheel opacity changes"
+  },
+  "setting_remember_panel_state_label": {
+    "message": "Remember panel open/closed state"
+  },
+  "setting_delete_confirmation_label": {
+    "message": "Ask before deleting a layer"
+  },
+  "setting_allow_position_change_locked_label": {
+    "message": "Allow position changes when locked"
+  },
+  "setting_allow_hotkeys_position_locked_label": {
+    "message": "Allow hotkey position changes when locked"
+  },
+  "setting_new_layer_scroll_position_label": {
+    "message": "Place new layers at the current scroll position"
+  },
+  "setting_new_layer_make_active_label": {
+    "message": "Make new layers active"
+  },
+  "setting_new_layer_show_label": {
+    "message": "Show new layers"
+  },
+  "setting_new_layer_unlock_label": {
+    "message": "Unlock new layers"
+  },
+  "setting_custom_css_label": {
+    "message": "Custom CSS code"
+  },
+  "setting_custom_css_help": {
+    "message": "Injected into the current tab before PixelPerfect opens."
+  },
+  "content_panel_aria": {
+    "message": "PixelPerfect controls"
+  },
+  "content_expand_panel_body": {
+    "message": "Expand panel body"
+  },
+  "content_collapse_panel_body": {
+    "message": "Collapse panel body"
+  },
+  "content_close_pixelperfect": {
+    "message": "Close PixelPerfect"
+  },
+  "content_add_layer": {
+    "message": "Add layer"
+  },
+  "content_file_must_contain_image": {
+    "message": "File must contain an image."
+  },
+  "content_delete_layer_confirm": {
+    "message": "Delete layer \"$1\"?"
+  },
+  "content_layer_visibility_aria": {
+    "message": "Layer visibility"
+  },
+  "content_hide": {
+    "message": "Hide"
+  },
+  "content_show": {
+    "message": "Show"
+  },
+  "content_unlock": {
+    "message": "Unlock"
+  },
+  "content_lock": {
+    "message": "Lock"
+  },
+  "content_invert": {
+    "message": "Invert"
+  },
+  "content_settings": {
+    "message": "Settings"
+  },
+  "content_x_label": {
+    "message": "X"
+  },
+  "content_y_label": {
+    "message": "Y"
+  },
+  "content_opacity": {
+    "message": "Opacity"
+  },
+  "content_scale": {
+    "message": "Scale"
+  },
+  "content_empty_state": {
+    "message": "Add an image layer to start comparing the page."
+  },
+  "content_toggle_layer_aria": {
+    "message": "Toggle $1"
+  },
+  "content_delete_layer_aria": {
+    "message": "Delete $1"
+  },
+  "content_layer_on": {
+    "message": "On"
+  },
+  "content_layer_off": {
+    "message": "Off"
+  },
+  "content_delete": {
+    "message": "Delete"
+  },
+  "background_overlay_file_not_found": {
+    "message": "Overlay file was not found in extension storage."
+  },
+  "background_script_execution_disabled": {
+    "message": "Arbitrary script execution is intentionally disabled in the modern build."
+  },
+  "popup_tab_not_allowed_title": {
+    "message": "PixelPerfect"
+  },
+  "popup_tab_not_allowed_heading": {
+    "message": "PixelPerfect"
+  },
+  "popup_tab_not_allowed_message": {
+    "message": "This page cannot run extension overlays. Open a regular web page and click the extension icon again."
+  },
+  "popup_file_access_title": {
+    "message": "File access is disabled"
+  },
+  "popup_file_access_heading": {
+    "message": "File access is disabled"
+  },
+  "popup_file_access_message": {
+    "message": "Enable \"Allow access to file URLs\" for PixelPerfect on the Chrome extensions page to use overlays on local files."
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_extension_name__",
+  "description": "__MSG_extension_description__",
+  "version": "1.0.0",
+  "default_locale": "ru",
+  "icons": {
+    "16": "favicon.svg",
+    "48": "favicon.svg",
+    "128": "favicon.svg"
+  },
+  "action": {
+    "default_icon": "favicon.svg",
+    "default_title": "__MSG_action_title__",
+    "default_popup": "src/popup/tab-not-allowed.html"
+  },
+  "background": {
+    "service_worker": "service-worker-loader.js",
+    "type": "module"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  },
+  "content_scripts": [
+    {
+      "js": [
+        "assets/index.tsx-loader-CaiF1iri.js"
+      ],
+      "matches": [
+        "<all_urls>"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "permissions": [
+    "tabs",
+    "scripting",
+    "storage",
+    "unlimitedStorage"
+  ],
+  "options_page": "src/options/index.html",
+  "web_accessible_resources": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "resources": [
+        "favicon.svg",
+        "src/popup/file-scheme-access-not-allowed.html",
+        "assets/PixelPerfectLogo-D-Oxl9ds.js",
+        "assets/settings-DttnG84F.js",
+        "assets/messages-fkKR5aR6.js",
+        "assets/index.tsx-DdKny4JF.js"
+      ],
+      "use_dynamic_url": false
+    }
+  ]
+}
